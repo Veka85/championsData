@@ -1,0 +1,6279 @@
+[
+    {
+        "name": "Senna",
+        "id": 235,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Sona",
+            "Pantheon",
+            "Nami",
+            "Seraphine",
+            "Thresh",
+            "Lux"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Aatrox",
+        "id": 266,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Singed",
+            "Malphite",
+            "Yone",
+            "Garen",
+            "Irelia",
+            "Ambessa"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Ahri",
+        "id": 103,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Fizz",
+            "Annie",
+            "Katarina",
+            "LeBlanc",
+            "Veigar",
+            "Diana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Akali",
+        "id": 84,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Twisted Fate",
+            "Lissandra",
+            "Ahri",
+            "Malzahar",
+            "Galio",
+            "Vladimir"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Akshan",
+        "id": 166,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Malphite",
+            "Brand",
+            "Yasuo",
+            "Xerath",
+            "LeBlanc",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Alistar",
+        "id": 12,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Swain",
+            "Karma",
+            "Braum",
+            "Milio",
+            "Bard"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Force of Nature",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Ambessa",
+        "id": 800,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Quinn",
+            "Singed",
+            "Garen",
+            "Teemo",
+            "Malphite",
+            "Volibear"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Amumu",
+        "id": 32,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Evelynn",
+            "Jax",
+            "Sylas",
+            "Shyvana",
+            "Xin Zhao",
+            "Vi"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Force of Nature",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Anivia",
+        "id": 34,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xerath",
+            "Katarina",
+            "Ahri",
+            "Fizz",
+            "Naafiri",
+            "Diana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Annie",
+        "id": 1,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Irelia",
+            "Fizz",
+            "Zed",
+            "Veigar",
+            "Vladimir",
+            "Aurora"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Aphelios",
+        "id": 523,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Brand",
+            "Ziggs",
+            "Smolder",
+            "Caitlyn",
+            "Ashe",
+            "Twitch"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Ashe",
+        "id": 22,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Brand",
+            "Jinx",
+            "Miss Fortune",
+            "Vayne",
+            "Samira"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Aurelion Sol",
+        "id": 136,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Fizz",
+            "Kassadin",
+            "Katarina",
+            "Yone",
+            "Zed",
+            "Sylas"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Azir",
+        "id": 268,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Twisted Fate",
+            "Xerath",
+            "LeBlanc",
+            "Lissandra",
+            "Ekko",
+            "Anivia"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Bard",
+        "id": 432,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Shaco",
+            "Senna",
+            "Nami",
+            "Lulu",
+            "Milio",
+            "Soraka"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Force of Nature",
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Bel'Veth",
+        "id": 200,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Fiddlesticks",
+            "Amumu",
+            "Briar",
+            "Talon",
+            "Warwick",
+            "Lillia"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen"
+        ]
+    },
+    {
+        "name": "Blitzcrank",
+        "id": 53,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rell",
+            "Leona",
+            "Thresh",
+            "Braum",
+            "Bard",
+            "Brand"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Brand",
+        "id": 63,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Yuumi",
+            "Nami",
+            "Seraphine",
+            "Milio",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Braum",
+        "id": 201,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Senna",
+            "Shaco",
+            "Seraphine",
+            "Bard",
+            "Morgana",
+            "Brand"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Briar",
+        "id": 233,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Aatrox",
+            "Shyvana",
+            "Xin Zhao",
+            "Wukong",
+            "Fiddlesticks"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Caitlyn",
+        "id": 51,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Smolder",
+            "Jhin",
+            "Ashe",
+            "Jinx",
+            "Vayne"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Camille",
+        "id": 164,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Warwick",
+            "Shen",
+            "Renekton",
+            "Teemo",
+            "Ornn",
+            "Volibear"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Chempunk Chainsword",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Cassiopeia",
+        "id": 69,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "LeBlanc",
+            "Xin Zhao",
+            "Malzahar",
+            "Xerath",
+            "Orianna",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Cho'Gath",
+        "id": 31,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Shen",
+            "Olaf",
+            "Sett",
+            "Dr. Mundo",
+            "Irelia",
+            "Gwen"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Corki",
+        "id": 42,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Smolder",
+            "Yasuo",
+            "Ashe",
+            "Caitlyn",
+            "Jinx",
+            "Kai'Sa"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Darius",
+        "id": 122,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Vayne",
+            "Yorick",
+            "Teemo",
+            "Malphite",
+            "Volibear",
+            "Dr. Mundo"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Diana",
+        "id": 131,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Galio",
+            "Hwei",
+            "Viktor",
+            "Malzahar",
+            "Akali",
+            "Xerath"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Dr. Mundo",
+        "id": 36,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Yasuo",
+            "Olaf",
+            "Yone",
+            "Gwen",
+            "Shen",
+            "Irelia"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Draven",
+        "id": 119,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Swain",
+            "Yasuo",
+            "Smolder",
+            "Caitlyn",
+            "Ashe",
+            "Jinx"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Ekko",
+        "id": 245,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Twisted Fate",
+            "Yasuo",
+            "Akali",
+            "Vladimir",
+            "Diana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Elise",
+        "id": 60,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Nunu & Willump",
+            "Aatrox",
+            "Nocturne",
+            "Jarvan IV",
+            "Naafiri",
+            "Wukong"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Evelynn",
+        "id": 28,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Elise",
+            "Shyvana",
+            "Master Yi",
+            "Jarvan IV",
+            "Talon",
+            "Briar"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Ezreal",
+        "id": 81,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Nilah",
+            "Lucian",
+            "Miss Fortune",
+            "Vayne",
+            "Sivir"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Fiddlesticks",
+        "id": 9,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ekko",
+            "Karthus",
+            "Nocturne",
+            "Shyvana",
+            "Shaco",
+            "Sylas"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Fiora",
+        "id": 114,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Wukong",
+            "Warwick",
+            "Teemo",
+            "Sett",
+            "Kayle",
+            "Tryndamere"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Fizz",
+        "id": 105,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Pantheon",
+            "Sion",
+            "Sylas",
+            "Lissandra",
+            "Akali",
+            "Diana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Galio",
+        "id": 3,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vel'Koz",
+            "Smolder",
+            "Zed",
+            "Yone",
+            "Xerath",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Gangplank",
+        "id": 41,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 1,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Quinn",
+            "Ryze",
+            "Malphite",
+            "Sion",
+            "Tryndamere",
+            "Fiora"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Garen",
+        "id": 86,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Kayle",
+            "Tahm Kench",
+            "Malphite",
+            "Gangplank",
+            "Camille",
+            "Vayne"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Gnar",
+        "id": 150,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kled",
+            "Kayle",
+            "Malphite",
+            "Teemo",
+            "Sion",
+            "Ornn"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Force of Nature",
+            "Chempunk Chainsword"
+        ]
+    },
+    {
+        "name": "Gragas",
+        "id": 79,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xin Zhao",
+            "Dr. Mundo",
+            "Teemo",
+            "Garen",
+            "Sett",
+            "Shen"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Graves",
+        "id": 104,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Fiddlesticks",
+            "Naafiri",
+            "Shyvana",
+            "Wukong",
+            "Kindred"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Gwen",
+        "id": 887,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Camille",
+            "Warwick",
+            "Teemo",
+            "Nasus",
+            "Irelia",
+            "Fiora"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Hecarim",
+        "id": 120,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Briar",
+            "Lee Sin",
+            "Master Yi",
+            "Shyvana",
+            "Sylas"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Heimerdinger",
+        "id": 74,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Anivia",
+            "Gragas",
+            "Garen",
+            "Nasus",
+            "Ornn",
+            "Kayle"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Hwei",
+        "id": 910,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Katarina",
+            "Lux",
+            "Ahri",
+            "Xerath",
+            "Zed",
+            "Yone"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Illaoi",
+        "id": 420,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Gwen",
+            "Teemo",
+            "Mordekaiser",
+            "Garen",
+            "Kayle",
+            "Varus"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword"
+        ]
+    },
+    {
+        "name": "Irelia",
+        "id": 39,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Tryndamere",
+            "Sett",
+            "Garen",
+            "Malphite",
+            "Jax",
+            "Volibear"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Ivern",
+        "id": 427,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Teemo",
+            "Rengar",
+            "Kha'Zix",
+            "Talon",
+            "Naafiri",
+            "Ekko"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Janna",
+        "id": 40,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Tahm Kench",
+            "Sona",
+            "Nami",
+            "Lulu",
+            "Senna",
+            "Leona"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Jarvan IV",
+        "id": 59,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Bel'Veth",
+            "Jayce",
+            "Lee Sin",
+            "Graves",
+            "Viego",
+            "Xin Zhao"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Jax",
+        "id": 24,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Singed",
+            "Garen",
+            "K'Sante",
+            "Sion",
+            "Shen",
+            "Dr. Mundo"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Jayce",
+        "id": 126,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Pantheon",
+            "Olaf",
+            "Malphite",
+            "Irelia",
+            "Gangplank",
+            "Sion"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Jhin",
+        "id": 202,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Brand",
+            "Ashe",
+            "Jinx",
+            "Vayne",
+            "Samira"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Jinx",
+        "id": 222,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Smolder",
+            "Ashe",
+            "Ezreal",
+            "Miss Fortune",
+            "Twitch"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "K'Sante",
+        "id": 897,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Smolder",
+            "Kayle",
+            "Garen",
+            "Teemo",
+            "Malphite",
+            "Sion"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Kai'Sa",
+        "id": 145,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Nilah",
+            "Jinx",
+            "Lucian",
+            "Miss Fortune",
+            "Samira"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Mortal Reminder",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Kalista",
+        "id": 429,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Karthus",
+            "Brand",
+            "Smolder",
+            "Caitlyn",
+            "Jinx",
+            "Miss Fortune"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Edge of Night",
+            "Banshee's Veil",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Karma",
+        "id": 43,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Poppy",
+            "Sona",
+            "Nami",
+            "Seraphine",
+            "Nautilus",
+            "Bard"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Karthus",
+        "id": 30,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Udyr",
+            "Teemo",
+            "Lee Sin",
+            "Kayn",
+            "Nocturne",
+            "Master Yi"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Kassadin",
+        "id": 38,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Pantheon",
+            "Smolder",
+            "Ahri",
+            "Katarina",
+            "Zed",
+            "Lissandra"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Zhonya's Hourglass",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Katarina",
+        "id": 55,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Diana",
+            "Lux",
+            "Yasuo",
+            "Viktor",
+            "Fizz",
+            "Vladimir"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Kayle",
+        "id": 10,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xin Zhao",
+            "Gwen",
+            "Malphite",
+            "Yone",
+            "Jax",
+            "Sion"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Kayn",
+        "id": 141,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rek'Sai",
+            "Rammus",
+            "Master Yi",
+            "Nocturne",
+            "Shyvana",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Kennen",
+        "id": 85,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Olaf",
+            "Gwen",
+            "Irelia",
+            "Nasus",
+            "Ornn",
+            "Sion"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Kha'Zix",
+        "id": 121,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Naafiri",
+            "Lee Sin",
+            "Kayn",
+            "Rengar",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Kindred",
+        "id": 203,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Elise",
+            "Amumu",
+            "Nocturne",
+            "Master Yi",
+            "Naafiri",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Kled",
+        "id": 240,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Heimerdinger",
+            "Varus",
+            "Sett",
+            "Teemo",
+            "Sion",
+            "K'Sante"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Kog'Maw",
+        "id": 96,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kalista",
+            "Swain",
+            "Smolder",
+            "Caitlyn",
+            "Ashe",
+            "Jinx"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Zhonya's Hourglass",
+            "Mortal Reminder",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Leblanc",
+        "id": 7,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vex",
+            "Naafiri",
+            "Viktor",
+            "Malzahar",
+            "Katarina",
+            "Lissandra"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Lee Sin",
+        "id": 64,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rek'Sai",
+            "Gragas",
+            "Nocturne",
+            "Naafiri",
+            "Wukong",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Leona",
+        "id": 89,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Taric",
+            "Zilean",
+            "Seraphine",
+            "Morgana",
+            "Senna",
+            "Soraka"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Lillia",
+        "id": 876,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Ivern",
+            "Jayce",
+            "Viego",
+            "Master Yi",
+            "Talon",
+            "Zed"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Force of Nature",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Lissandra",
+        "id": 127,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xerath",
+            "Cassiopeia",
+            "Katarina",
+            "Viktor",
+            "Vladimir",
+            "Lux"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Lucian",
+        "id": 236,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Brand",
+            "Kog'Maw",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Miss Fortune"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Lulu",
+        "id": 117,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Braum",
+            "Senna",
+            "Nami",
+            "Seraphine",
+            "Thresh",
+            "Soraka"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Lux",
+        "id": 99,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Soraka",
+            "Seraphine",
+            "Nami",
+            "Karma",
+            "Milio",
+            "Blitzcrank"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Malphite",
+        "id": 54,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Tahm Kench",
+            "Singed",
+            "Sylas",
+            "Mordekaiser",
+            "Dr. Mundo",
+            "Sion"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Malzahar",
+        "id": 90,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Sion",
+            "Ziggs",
+            "Ahri",
+            "Xerath",
+            "Fizz",
+            "Veigar"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Maokai",
+        "id": 57,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Soraka",
+            "Seraphine",
+            "Nami",
+            "Lulu",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Master Yi",
+        "id": 11,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Rammus",
+            "Ivern",
+            "Naafiri",
+            "Briar",
+            "Vi",
+            "Warwick"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Milio",
+        "id": 902,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Blitzcrank",
+            "Thresh",
+            "Lulu",
+            "Karma",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Miss Fortune",
+        "id": 21,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Smolder",
+            "Caitlyn",
+            "Jhin",
+            "Jinx",
+            "Twitch"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Mordekaiser",
+        "id": 82,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Singed",
+            "Rumble",
+            "Volibear",
+            "Yone",
+            "Yorick",
+            "Vayne"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Morgana",
+        "id": 25,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Yuumi",
+            "Xerath",
+            "Nami",
+            "Karma",
+            "Milio",
+            "Lulu"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Naafiri",
+        "id": 950,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Fiddlesticks",
+            "Hecarim",
+            "Nocturne",
+            "Kayn",
+            "Xin Zhao",
+            "Shyvana"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Nami",
+        "id": 267,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Taric",
+            "Poppy",
+            "Seraphine",
+            "Thresh",
+            "Milio",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Nasus",
+        "id": 75,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Warwick",
+            "Olaf",
+            "Garen",
+            "Yone",
+            "Sion",
+            "Aatrox"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Nautilus",
+        "id": 111,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Braum",
+            "Rell",
+            "Thresh",
+            "Seraphine",
+            "Leona",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Neeko",
+        "id": 518,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Maokai",
+            "Zilean",
+            "Thresh",
+            "Seraphine",
+            "Nami",
+            "Bard"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Nidalee",
+        "id": 76,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Evelynn",
+            "Fiddlesticks",
+            "Nocturne",
+            "Kayn",
+            "Shyvana",
+            "Shaco"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Nilah",
+        "id": 895,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Brand",
+            "Xayah",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Miss Fortune"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Nocturne",
+        "id": 56,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Aatrox",
+            "Rammus",
+            "Master Yi",
+            "Jarvan IV",
+            "Shyvana",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Nunu & Willump",
+        "id": 20,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Qiyana",
+            "Evelynn",
+            "Kayn",
+            "Master Yi",
+            "Hecarim",
+            "Warwick"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Olaf",
+        "id": 2,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Kled",
+            "Tryndamere",
+            "Garen",
+            "Jax",
+            "Vayne",
+            "Illaoi"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Force of Nature",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Orianna",
+        "id": 61,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Brand",
+            "Diana",
+            "Malzahar",
+            "Xerath",
+            "Katarina",
+            "Syndra"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Ornn",
+        "id": 516,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Illaoi",
+            "Shen",
+            "Garen",
+            "Yone",
+            "Sion",
+            "Kayle"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Pantheon",
+        "id": 80,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Poppy",
+            "Taric",
+            "Thresh",
+            "Leona",
+            "Soraka",
+            "Alistar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Poppy",
+        "id": 78,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Tahm Kench",
+            "Sona",
+            "Nautilus",
+            "Bard",
+            "Senna",
+            "Braum"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Edge of Night",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Pyke",
+        "id": 555,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Taric",
+            "Elise",
+            "Thresh",
+            "Leona",
+            "Senna",
+            "Milio"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Chempunk Chainsword",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Qiyana",
+        "id": 246,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Malphite",
+            "Fizz",
+            "Lissandra",
+            "Diana",
+            "Twisted Fate",
+            "LeBlanc"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Quinn",
+        "id": 133,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Nunu & Willump",
+            "Nocturne",
+            "Naafiri",
+            "Talon",
+            "Ekko"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Rakan",
+        "id": 497,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Renata Glasc",
+            "Sylas",
+            "Nami",
+            "Seraphine",
+            "Milio",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage"
+        ]
+    },
+    {
+        "name": "Rammus",
+        "id": 33,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Aatrox",
+            "Evelynn",
+            "Lee Sin",
+            "Shyvana",
+            "Lillia",
+            "Jarvan IV"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Rek'Sai",
+        "id": 421,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Aatrox",
+            "Karthus",
+            "Graves",
+            "Xin Zhao",
+            "Briar",
+            "Vi"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Rell",
+        "id": 526,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Brand",
+            "Zilean",
+            "Nami",
+            "Seraphine",
+            "Leona",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Renata Glasc",
+        "id": 888,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Maokai",
+            "Taric",
+            "Seraphine",
+            "Karma",
+            "Senna",
+            "Bard"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Renekton",
+        "id": 58,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kled",
+            "Varus",
+            "Garen",
+            "Teemo",
+            "Ornn",
+            "Illaoi"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Rengar",
+        "id": 107,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Aatrox",
+            "Rek'Sai",
+            "Master Yi",
+            "Nocturne",
+            "Xin Zhao",
+            "Wukong"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Riven",
+        "id": 92,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Quinn",
+            "Illaoi",
+            "Garen",
+            "Malphite",
+            "Volibear",
+            "Fiora"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Rumble",
+        "id": 68,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kayle",
+            "Gragas",
+            "Yone",
+            "Sion",
+            "Sett",
+            "Gwen"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Ryze",
+        "id": 13,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vel'Koz",
+            "Aurelion Sol",
+            "Malzahar",
+            "Yone",
+            "Galio",
+            "Naafiri"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Samira",
+        "id": 360,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xayah",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Miss Fortune",
+            "Vayne"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Sejuani",
+        "id": 113,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rek'Sai",
+            "Wukong",
+            "Lee Sin",
+            "Xin Zhao",
+            "Lillia",
+            "Hecarim"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Seraphine",
+        "id": 147,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Milio",
+            "Nami",
+            "Senna",
+            "Bard",
+            "Pyke"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Sett",
+        "id": 875,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Kennen",
+            "Warwick",
+            "Malphite",
+            "Teemo",
+            "Volibear",
+            "Jax"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword"
+        ]
+    },
+    {
+        "name": "Shaco",
+        "id": 35,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rammus",
+            "Nocturne",
+            "Kayn",
+            "Shyvana",
+            "Briar",
+            "Jarvan IV"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Shen",
+        "id": 98,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vayne",
+            "Urgot",
+            "Sett",
+            "Aatrox",
+            "Illaoi",
+            "Singed"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Shyvana",
+        "id": 102,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Rek'Sai",
+            "Sylas",
+            "Kha'Zix",
+            "Lillia",
+            "Volibear",
+            "Udyr"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword"
+        ]
+    },
+    {
+        "name": "Singed",
+        "id": 27,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vayne",
+            "Riven",
+            "Gangplank",
+            "Yorick",
+            "Tryndamere",
+            "Jayce"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Sion",
+        "id": 14,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Dr. Mundo",
+            "Singed",
+            "Garen",
+            "Yone",
+            "Aatrox",
+            "Gwen"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Sivir",
+        "id": 15,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kog'Maw",
+            "Twitch",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Lucian"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Skarner",
+        "id": 72,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Aatrox",
+            "Pantheon",
+            "Graves",
+            "Master Yi",
+            "Shyvana",
+            "Jarvan IV"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Smolder",
+        "id": 901,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Brand",
+            "Kog'Maw",
+            "Ashe",
+            "Jinx",
+            "Twitch",
+            "Aphelios"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Sona",
+        "id": 37,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Seraphine",
+            "Thresh",
+            "Milio",
+            "Bard",
+            "Yuumi",
+            "Brand"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Soraka",
+        "id": 16,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Janna",
+            "Zilean",
+            "Nami",
+            "Seraphine",
+            "Nautilus",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Swain",
+        "id": 50,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vel'Koz",
+            "Ashe",
+            "Nami",
+            "Brand",
+            "Milio",
+            "Morgana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Morellonomicon"
+        ]
+    },
+    {
+        "name": "Sylas",
+        "id": 517,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Taliyah",
+            "Vladimir",
+            "Yasuo",
+            "Malzahar",
+            "Galio",
+            "LeBlanc"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Syndra",
+        "id": 134,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Ekko",
+            "Katarina",
+            "Zed",
+            "Fizz",
+            "Lux",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Tahm Kench",
+        "id": 223,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Senna",
+            "Milio",
+            "Nami",
+            "Seraphine",
+            "Braum",
+            "Morgana"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Taliyah",
+        "id": 163,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ekko",
+            "Kassadin",
+            "Zed",
+            "Xerath",
+            "Katarina",
+            "Syndra"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Talon",
+        "id": 91,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rek'Sai",
+            "Warwick",
+            "Lee Sin",
+            "Nocturne",
+            "Shyvana",
+            "Sylas"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Taric",
+        "id": 44,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vel'Koz",
+            "Senna",
+            "Seraphine",
+            "Milio",
+            "Soraka",
+            "Brand"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Thornmail",
+            "Spirit Visage"
+        ]
+    },
+    {
+        "name": "Teemo",
+        "id": 17,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xin Zhao",
+            "Malphite",
+            "Sion",
+            "Gangplank",
+            "Ornn",
+            "Akali"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Thresh",
+        "id": 412,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Taric",
+            "Seraphine",
+            "Leona",
+            "Braum",
+            "Morgana",
+            "Senna"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Tristana",
+        "id": 18,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Nilah",
+            "Smolder",
+            "Jinx",
+            "Kai'Sa",
+            "Miss Fortune",
+            "Lucian"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Trundle",
+        "id": 48,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Vladimir",
+            "Ambessa",
+            "Malphite",
+            "Ornn",
+            "Teemo",
+            "Yone"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Tryndamere",
+        "id": 23,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Gragas",
+            "Pantheon",
+            "Malphite",
+            "Teemo",
+            "Nasus",
+            "Volibear"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Chempunk Chainsword",
+            "Mortal Reminder"
+        ],
+        "builds": [
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Twisted Fate",
+        "id": 4,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xin Zhao",
+            "Fizz",
+            "Katarina",
+            "Yone",
+            "Diana",
+            "Hwei"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Twitch",
+        "id": 29,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Nilah",
+            "Smolder",
+            "Miss Fortune",
+            "Vayne",
+            "Samira"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Mortal Reminder",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Udyr",
+        "id": 77,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Elise",
+            "Amumu",
+            "Jarvan IV",
+            "Lillia",
+            "Ekko",
+            "Wukong"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Urgot",
+        "id": 6,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Wukong",
+            "Olaf",
+            "Teemo",
+            "Sett",
+            "Yorick",
+            "Sion"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Edge of Night",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Varus",
+        "id": 110,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Miss Fortune",
+            "Vayne"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Mortal Reminder",
+            "Serpent's Fang",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Vayne",
+        "id": 67,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Kog'Maw",
+            "Smolder",
+            "Ashe",
+            "Jinx",
+            "Miss Fortune",
+            "Yunara"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Veigar",
+        "id": 45,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Fizz",
+            "Katarina",
+            "Zed",
+            "Xerath",
+            "Vladimir",
+            "Naafiri"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Vel'Koz",
+        "id": 161,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Zilean",
+            "Xerath",
+            "Nami",
+            "Seraphine",
+            "Thresh",
+            "Lulu"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Vex",
+        "id": 711,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Smolder",
+            "Aurelion Sol",
+            "Viktor",
+            "Vladimir",
+            "Syndra",
+            "Veigar"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Vi",
+        "id": 254,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Karthus",
+            "Ivern",
+            "Viego",
+            "Nocturne",
+            "Sylas",
+            "Briar"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Serpent's Fang"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Viego",
+        "id": 234,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ivern",
+            "Rammus",
+            "Wukong",
+            "Warwick",
+            "Amumu",
+            "Evelynn"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Viktor",
+        "id": 112,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Xerath",
+            "Twisted Fate",
+            "Akali",
+            "Fizz",
+            "Anivia",
+            "Vladimir"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Vladimir",
+        "id": 8,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Malzahar",
+            "Xin Zhao",
+            "LeBlanc",
+            "Syndra",
+            "Lux",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Volibear",
+        "id": 106,
+        "CC": true,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Kayle",
+            "Teemo",
+            "Jax",
+            "Malphite",
+            "Illaoi",
+            "Shen"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Warwick",
+        "id": 19,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Nidalee",
+            "Rammus",
+            "Shyvana",
+            "Briar",
+            "Jarvan IV",
+            "Vi"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Force of Nature"
+        ]
+    },
+    {
+        "name": "Wukong",
+        "id": 62,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Aatrox",
+            "Karthus",
+            "Shyvana",
+            "Talon",
+            "Lillia",
+            "Jax"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Xayah",
+        "id": 498,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Ziggs",
+            "Smolder",
+            "Ashe",
+            "Caitlyn",
+            "Jinx",
+            "Draven"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Xerath",
+        "id": 101,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Fizz",
+            "Naafiri",
+            "Ahri",
+            "Zed",
+            "Katarina",
+            "Twisted Fate"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Xin Zhao",
+        "id": 5,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Jax",
+            "Ivern",
+            "Nocturne",
+            "Kayn",
+            "Vi",
+            "Shyvana"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Yasuo",
+        "id": 157,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 2,
+        "Magic": 1,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Renekton",
+            "Lissandra",
+            "Malzahar",
+            "Vladimir",
+            "Vex",
+            "Annie"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Spirit Visage",
+            "Force of Nature",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Yone",
+        "id": 777,
+        "CC": true,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Malphite",
+            "Pantheon",
+            "Ahri",
+            "Katarina",
+            "Vladimir",
+            "Lissandra"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Spirit Visage",
+            "Mortal Reminder"
+        ]
+    },
+    {
+        "name": "Yorick",
+        "id": 83,
+        "CC": false,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 1,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Yone",
+            "Xin Zhao",
+            "Garen",
+            "Renekton",
+            "Sion",
+            "Irelia"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Yuumi",
+        "id": 350,
+        "CC": false,
+        "Heal": true,
+        "Shield": true,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Leona",
+            "Poppy",
+            "Seraphine",
+            "Nautilus",
+            "Milio",
+            "Pyke"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Zac",
+        "id": 154,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Rek'Sai",
+            "Ivern",
+            "Graves",
+            "Jarvan IV",
+            "Hecarim",
+            "Amumu"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Zhonya's Hourglass",
+            "Spirit Visage",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Zed",
+        "id": 238,
+        "CC": false,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 3,
+        "Magic": 0,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Malphite",
+            "Vladimir",
+            "Katarina",
+            "Malzahar",
+            "Fizz",
+            "Diana"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail"
+        ],
+        "builds": [
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Serpent's Fang"
+        ]
+    },
+    {
+        "name": "Zeri",
+        "id": 221,
+        "CC": false,
+        "Heal": false,
+        "Shield": true,
+        "Physical": 3,
+        "Magic": 2,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Swain",
+            "Smolder",
+            "Ashe",
+            "Caitlyn",
+            "Jinx",
+            "Miss Fortune"
+        ],
+        "counterPool": [
+            "Plated Steelcaps",
+            "Frozen Heart",
+            "Randuin's Omen",
+            "Thornmail",
+            "Warden's Mail",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Serpent's Fang",
+            "Shadowflame"
+        ],
+        "builds": [
+            "Randuin's Omen",
+            "Maw of Malmortius",
+            "Mortal Reminder",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Ziggs",
+        "id": 115,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Yasuo",
+            "Vayne",
+            "Smolder",
+            "Yunara",
+            "Samira",
+            "Sivir"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Zilean",
+        "id": 26,
+        "CC": true,
+        "Heal": true,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Lux",
+            "Xerath",
+            "Senna",
+            "Pyke",
+            "Sona",
+            "Brand"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature",
+            "Chempunk Chainsword",
+            "Mortal Reminder",
+            "Morellonomicon"
+        ],
+        "builds": [
+            "Frozen Heart",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Zoe",
+        "id": 142,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 1,
+        "counterChampions": [
+            "Sion",
+            "Naafiri",
+            "Katarina",
+            "Malzahar",
+            "Fizz",
+            "Ekko"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    },
+    {
+        "name": "Zyra",
+        "id": 143,
+        "CC": true,
+        "Heal": false,
+        "Shield": false,
+        "Physical": 0,
+        "Magic": 3,
+        "TrueDmg": 0,
+        "counterChampions": [
+            "Poppy",
+            "Rell",
+            "Lulu",
+            "Milio",
+            "Senna",
+            "Leona"
+        ],
+        "counterPool": [
+            "Mercury's Treads",
+            "Maw of Malmortius",
+            "Edge of Night",
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Spirit Visage",
+            "Force of Nature"
+        ],
+        "builds": [
+            "Zhonya's Hourglass",
+            "Banshee's Veil",
+            "Morellonomicon",
+            "Shadowflame"
+        ]
+    }
+]
