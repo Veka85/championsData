@@ -1,0 +1,10 @@
+{
+    "betaActive": true,
+    "betaExpiresAt": "2026-09-01T00:00:00Z",
+    "betaExpiredMessage": "The DraftLens beta has ended. Thank you for playing!",
+    "features": {
+      "counterItems": true,
+      "counterChampions": true,
+      "liveClient": true
+    }
+  }
